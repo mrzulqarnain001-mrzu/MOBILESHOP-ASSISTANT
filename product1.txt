@@ -1,0 +1,2 @@
+1-Mobile	Infinix	not yet	5000Mhz	5000	2
+2-Mobile	Oppo	Not yet	6000Mhz	3500	1
